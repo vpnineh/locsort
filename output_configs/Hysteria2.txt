@@ -123,6 +123,7 @@ hy2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs%3D@10.10.34.36:443/?insecure=1
 hy2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs%3D@78.17.187.184:443/?hop_interval=10&sni=fin14qr.wwwinternetvideo.click#0553
 hy2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs%3D@78.17.187.184:443/?insecure=1&hop_interval=10&sni=fin14qr.wwwinternetvideo.click#فنلاند
 hy2://BWAFlp8g53@72.56.102.31:443/?insecure=1&hop_interval=10#هلند
+hy2://C0DD7bgChaltqnh/T2az6ijM@193.122.106.29:20000/?insecure=1&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh/T2az6ijM#🇰🇷
 hy2://C91FbOXGY9XRymrcEebtax9R1Nj62UizoT8S6kCb7xwey8IE@31.76.30.97:443/?insecure=1&hop_interval=10&sni=fast.wwwinternetvideo.click
 hy2://CQUPACy34t6Tjx8FdQdkCiYW@47.129.112.129:20000/?insecure=1&hop_interval=10&sni=sg-transit-3.nebulacloud.win#🇹🇼
 hy2://CQUPACy34t6Tjx8FdQdkCiYW@47.129.112.129:20000/?insecure=1&hop_interval=10&sni=sg-transit-3.nebulacloud.win&upmbps=100&downmbps=200#🇹🇼
