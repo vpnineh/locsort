@@ -1,4 +1,5 @@
 hy2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@89.125.156.80:443/?insecure=1&hop_interval=10&sni=pixelcast.wwwinternetvideo.click#آلمان
+hy2://6345ee32-7b62-4584-902d-07cfe588a02e@es2b.h1cloud.club:25232/?insecure=1&sni=03e488t.es9.h1clayd.click#🇩🇪
 hy2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.174:8080/?insecure=1&hop_interval=10&sni=hopp-romania-new.roxa.org#德国
 hy2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.178:8080/?insecure=1&hop_interval=10&sni=hopp-romania-new.roxa.org#德国
 hy2://Telegram%40vpnjey@31.76.27.23:37009/?insecure=1&hop_interval=10&sni=de.vpnjey.store&obfs=salamander&obfs-password=Telegram%40vpnjey#آلمان

@@ -59,7 +59,6 @@ hy2://52e3dd44-ed23-4030-b0cc-5b5a953f2d4d@104.165.205.42:8443/?hop_interval=10&
 hy2://5319f194c3164cd0f0dce502e83d60aa@23.95.28.131:443/?insecure=1&hop_interval=10&sni=www.bing.com&obfs=salamander&obfs-password=73221641ddc56c49b02bf110ac85afdb#🇺🇸US_2|3.2MB/s
 hy2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.40:8443/?hop_interval=10&sni=speedtestmark.com#0318
 hy2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443/?hop_interval=10&sni=speedtestmark.com#4637
-hy2://57beeeb0-03fc-4fc9-94da-7604488a7134@154.40.49.216:40055/?insecure=1&sni=psstatic.cdn.bcebos.com&obfs=salamander&obfs-password=re61ep4ancwplwh8#🇺🇸
 hy2://585b7bfe-6269-4149-ae22-ff07c57b5510@157.228.137.81:443/?insecure=1&hop_interval=10&sni=msk2.nebuchadnezzar.ink&obfs=salamander&obfs-password=Xydh1mcz51VQHbbJ#EPODONIOS
 hy2://5a4c13ae-6673-11ee-a149-f23c9164ca5d@64.32.13.230:443/?hop_interval=10&sni=f452bbe9-tmm5c0-tpda83-1lkbs.los.hyhuawei.com#1999
 hy2://5bcodmhjtyfyyrqh@10.10.34.36:36758/?hop_interval=10&sni=cdn77.dmtr.ru&obfs=salamander&obfs-password=dzcb7hv6i2kx2zze
@@ -68,6 +67,8 @@ hy2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@64.32.13.230:443/?hop_interval=10&sni
 hy2://5fa748137b6d822308eea4611f474ad5@155.117.19.17:443/?hop_interval=10&sni=www.bing.com&obfs=salamander&obfs-password=a39ca173b57ac7021b08bf3e3de9f1f6#0673
 hy2://60e2a548-96aa-4850-a279-1edab743c39b@md1.cnyvpn.com:443/?insecure=1&hop_interval=10&sni=md1.cnyvpn.com#EPODONIOS
 hy2://617z9r1mbzbm1t5z@178.236.251.64:52000/?hop_interval=10&sni=giftcard.gisora.ir&obfs=salamander&obfs-password=09p333uviv2qal0y#Telegram
+hy2://6345ee32-7b62-4584-902d-07cfe588a02e@213.165.32.210:8443/?insecure=1&sni=se-213-165-32-210.sslip.io#🇸🇪29@exclavevpn
+hy2://6345ee32-7b62-4584-902d-07cfe588a02e@es2b.h1cloud.club:25232/?insecure=1&sni=03e488t.es9.h1clayd.click#🇩🇪
 hy2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443/?hop_interval=10&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx
 hy2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.106:443/?sni=de1-balance.rezproffx.ru#🇺🇸
 hy2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443/?sni=de2-balance.rezproffx.ru#🇺🇸
@@ -99,7 +100,6 @@ hy2://8fa4bea0-8703-11ef-83cc-f23c913c8d2b@64.32.13.230:443/?hop_interval=10&sni
 hy2://8fa4bea0-8703-11ef-83cc-f23c913c8d2b@64.32.13.230:443/?hop_interval=10&sni=402cf505-tly2o0-tn3jhp-1qthu.los.hyhuawei.com#1406
 hy2://8fb328f0-d8e0-4b11-a6db-3dadfc4f02a3@46.247.41.120:443/?hop_interval=10&sni=kz03hy01.tcp-reset-club.net#0951
 hy2://8z2e26xkqsa598s3@155.254.35.18:52000/?hop_interval=10&sni=gift-catalog.aroonia.ir&obfs=salamander&obfs-password=6cmj1dymhm79hopl#Telegram
-hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337/?insecure=1&sni=mother-earth.fyi#🇬🇧25@exclavevpn
 hy2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@64.32.13.230:443/?hop_interval=10&sni=49fe8226-tmm5c0-tuklme-ueq.los.hyhuawei.com#3358
 hy2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@64.32.13.230:443/?hop_interval=10&sni=5333a9dd-tmm5c0-tonrqx-1khwf.los.hyhuawei.com#2633
 hy2://9311376a-814b-49b3-af70-9c7e7507e20f@193.35.17.133:443/?hop_interval=10&sni=fin1.apexvpn.space#FI_1|4.2MB/s
@@ -128,6 +128,7 @@ hy2://C91FbOXGY9XRymrcEebtax9R1Nj62UizoT8S6kCb7xwey8IE@31.76.30.97:443/?insecure
 hy2://CQUPACy34t6Tjx8FdQdkCiYW@47.129.112.129:20000/?insecure=1&hop_interval=10&sni=sg-transit-3.nebulacloud.win#🇹🇼
 hy2://CQUPACy34t6Tjx8FdQdkCiYW@47.129.112.129:20000/?insecure=1&hop_interval=10&sni=sg-transit-3.nebulacloud.win&upmbps=100&downmbps=200#🇹🇼
 hy2://CnVfXXvMzh@72.56.92.120:443/?insecure=1&hop_interval=10&sni=hys13.wba-pn.ru
+hy2://Cqx5aT9Zux@185.200.199.179:54706/?sni=185.200.199.179#@VPsave
 hy2://EkF2Yw0Lc7@72.56.16.243:443/?insecure=1&hop_interval=10&sni=hys34.wba-pn.ru
 hy2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@85.159.228.22:443/?hop_interval=10&sni=hy2-latvia2.unlimited-access.ru
 hy2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@[2a05:541:126:20::1]:443/?hop_interval=10&sni=hy2-latvia2.unlimited-access.ru#5070
