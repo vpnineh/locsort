@@ -362,6 +362,7 @@ hy2://f4b80b26-b6d4-49a6-a460-f50efb7a457c@45.91.237.78:443/?hop_interval=10&sni
 hy2://f80fadf1-4f90-40e2-891f-e9a10146d960@87.229.95.140:443/?hop_interval=10&sni=55127e420fe3nl1.587458.xyz&obfs=salamander&obfs-password=i5mjtZaeVza5scg3#0442
 hy2://f860f2da-5035-11ed-bb74-f23c9164ca5d@64.32.13.230:443/?hop_interval=10&sni=36cbcc3d-tmm5c0-tnt75r-1k8ga.los.hyhuawei.com#0665
 hy2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@64.32.13.230:443/?hop_interval=10&sni=d758db8f-tmeqo0-0-1jcwu.los.hyhuawei.com#0590
+hy2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@85.8.201.247:443/?insecure=1&sni=cdn.mornismp.ru#🇮🇷28@exclavevpn
 hy2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@64.32.13.230:443/?hop_interval=10&sni=99a517d4-tmm5c0-u2e9xs-2b2n.los.hyhuawei.com#1988
 hy2://fmaznn1lrzys7ddy@65.109.198.221:52006/?hop_interval=10&sni=giftcard.gateway-stream.com&obfs=salamander&obfs-password=fuw2k1ddrouwxr3u#@v2ray_phoenix
 hy2://fmaznn1lrzys7ddy@65.109.198.221:52050/?hop_interval=10&sni=giftcard.gateway-stream.com#giftcard.gateway-stream.com:52050
