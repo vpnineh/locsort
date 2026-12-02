@@ -70,8 +70,6 @@ hy2://617z9r1mbzbm1t5z@178.236.251.64:52000/?hop_interval=10&sni=giftcard.gisora
 hy2://6345ee32-7b62-4584-902d-07cfe588a02e@213.165.32.210:8443/?insecure=1&sni=se-213-165-32-210.sslip.io#🇸🇪29@exclavevpn
 hy2://6345ee32-7b62-4584-902d-07cfe588a02e@es2b.h1cloud.club:25232/?insecure=1&sni=03e488t.es9.h1clayd.click#🇩🇪
 hy2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443/?hop_interval=10&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx
-hy2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.106:443/?sni=de1-balance.rezproffx.ru#🇺🇸
-hy2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443/?sni=de2-balance.rezproffx.ru#🇺🇸
 hy2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@64.32.13.230:443/?hop_interval=10&sni=ca3ddbd3-tmm5c0-tw2fdz-1s824.los.hyhuawei.com#3885
 hy2://6da2c981-8c77-4340-bda3-93399b7aea26@163.245.41.48:443/?hop_interval=10&sni=blogs.blog-forme.ru#1435
 hy2://6dcb725e-947e-4bbe-bb35-903374d57179@10.10.34.36:443/?insecure=1&hop_interval=10&sni=mkm.icu#美国
@@ -128,7 +126,6 @@ hy2://C91FbOXGY9XRymrcEebtax9R1Nj62UizoT8S6kCb7xwey8IE@31.76.30.97:443/?insecure
 hy2://CQUPACy34t6Tjx8FdQdkCiYW@47.129.112.129:20000/?insecure=1&hop_interval=10&sni=sg-transit-3.nebulacloud.win#🇹🇼
 hy2://CQUPACy34t6Tjx8FdQdkCiYW@47.129.112.129:20000/?insecure=1&hop_interval=10&sni=sg-transit-3.nebulacloud.win&upmbps=100&downmbps=200#🇹🇼
 hy2://CnVfXXvMzh@72.56.92.120:443/?insecure=1&hop_interval=10&sni=hys13.wba-pn.ru
-hy2://Cqx5aT9Zux@185.200.199.179:54706/?sni=185.200.199.179#@VPsave
 hy2://EkF2Yw0Lc7@72.56.16.243:443/?insecure=1&hop_interval=10&sni=hys34.wba-pn.ru
 hy2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@85.159.228.22:443/?hop_interval=10&sni=hy2-latvia2.unlimited-access.ru
 hy2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@[2a05:541:126:20::1]:443/?hop_interval=10&sni=hy2-latvia2.unlimited-access.ru#5070
@@ -373,6 +370,7 @@ hy2://g2d0ooqq3ykzsacc@65.109.198.221:52001/?hop_interval=10&sni=giftcard.gatewa
 hy2://g2d0ooqq3ykzsacc@65.109.198.221:52002/?hop_interval=10&sni=giftcard.gateway-stream.com&obfs=salamander&obfs-password=fuw2k1ddrouwxr3u
 hy2://g2d0ooqq3ykzsacc@65.109.198.221:52010/?hop_interval=10&sni=giftcard.gateway-stream.com&obfs=salamander&obfs-password=fuw2k1ddrouwxr3u
 hy2://gf1:gfhysteria2024@185.156.44.99:443/?insecure=1&hop_interval=10&sni=css.rbxcdn.com
+hy2://gf1:gfhysteria2024@185.156.44.99:443?insecure=1&sni=speedtest.tinkoff.ru#@VPsave
 hy2://gf1:gfhysteria2024@5.129.235.85:443/?hop_interval=10&sni=t.me#4169
 hy2://gf1:gfhysteria2024@5.129.235.85:443/?insecure=1&hop_interval=10&sni=www.linux.com#⭐️18@oneclickvpnkeys
 hy2://gf1@5.129.235.85:443/?insecure=1&hop_interval=10&sni=www.linux.com#⭐️18@oneclickvpnkeys
