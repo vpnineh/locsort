@@ -1,2 +1,1 @@
-hy2://C0DD7bgChaltqnh/T2az6ijM@193.122.106.29:20000/?insecure=1&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh/T2az6ijM#🇰🇷
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.36.93.74:443/?insecure=1&hop_interval=10&sni=vpn-kr-003.fastervpn.world#🇰🇷

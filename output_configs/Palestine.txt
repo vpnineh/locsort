@@ -1,1 +1,0 @@
-hy2://gf1:gfhysteria2024@185.156.44.99:443?insecure=1&sni=speedtest.tinkoff.ru#@VPsave
