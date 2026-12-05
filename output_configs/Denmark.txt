@@ -6,4 +6,5 @@ hy2://b4c8ee9caa74b7ba0a61@78.17.128.153:35076/?insecure=1&hop_interval=10&sni=s
 hy2://h_B9x3942fJ9x_Kpx3914KQ_nZ934HFg_rT@103.246.248.229:8080/?insecure=1&hop_interval=10&sni=hopp-legend-se.roxa.org#@OutlineReleasedKey
 hy2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.140:8443/?insecure=1&hop_interval=10&sni=grape-turbo-fr.roxa.org#@OutlineReleasedKey
 hy2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.152:8443/?insecure=1&hop_interval=10&sni=grape-turbo-fr.roxa.org#@OutlineReleasedKey
+tuic://c11ff50c-f582-11ee-94df-f23c9164ca5d:c11ff50c-f582-11ee-94df-f23c9164ca5d@04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net#@OutlineReleasedKey
 tuic://cd1b0ae0-4010-11ee-953a-f23c9164ca5d:cd1b0ae0-4010-11ee-953a-f23c9164ca5d@104.105.139.38:443?alpn=h3&congestion_control=bbr&sni=de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com&udp_relay_mode=native#@OutlineReleasedKey
