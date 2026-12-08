@@ -5,6 +5,7 @@ hy2://Telegram%40vpnjey@31.76.27.23:37009/?insecure=1&hop_interval=10&sni=de.vpn
 hy2://dffb4c3d-1e84-4938-8881-cad917e8efb2@87.120.187.192:443/?hop_interval=10&sni=de1.apexvpn.space#DE
 hy2://f0098427ecce06a25089f5c18f4ac666@92.5.43.121:443/?insecure=1&hop_interval=10&sni=www.bing.com&obfs=salamander&obfs-password=f832485b7363626ee836f58576aad25f#DE
 hy2://nqlool6l2dnfg45q@65.109.198.221:52021/?hop_interval=10&sni=giftcard.gateway-stream.com&obfs=salamander&obfs-password=fuw2k1ddrouwxr3u#-🇩🇪
+hy2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&sni=49.12.106.247#🇩🇪239379
 hy2://umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx@144.31.93.173:443/?insecure=1&hop_interval=10&sni=germany1.h2corp.local#德国
 hy2://zhangyang@130.61.50.75:6443/?hop_interval=10&sni=https%3A%2F%2Fwww.calmloud.com#آلمان
 hy2://zhangyang@130.61.50.75:6443/?insecure=1&hop_interval=10&sni=dash.cloudflare.com#آلمان
