@@ -1,4 +1,5 @@
 hy2://FuxeHy2_2026Pass@38.207.136.9:443/?insecure=1&sni=jp.fuxe-source.top#🇯🇵
+hy2://Qgzr9bt3Mk1I7JBPePZa1Q==@8.209.253.145:16888/?sni=8.209.253.145#🇯🇵
 hy2://ae0bdd0d-4269-40df-a263-d3bbebb21ab0@135.149.36.252:3488/?insecure=1&sni=admin.blob.core.windows.net#🇯🇵
 ss://119c0dae-7113-4b8e-bab2-66d659230a7a@172.67.243.218:443?type=ws&host=new-worker.rhyljiti.workers.dev&path=/new-worker.rhyljiti.workers.dev/?ed%3D2560&security=tls&fp=randomized&sni=new-worker.rhyljiti.workers.dev#new-work%F0%9F%87%AF%F0%9F%87%B5
 ss://a7239019-e707-4370-9358-8e66f1cd7803@jp2.connecton.surf:443?security=tls&type=ws&path=/vless#🇯🇵
