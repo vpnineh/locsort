@@ -1,0 +1,2 @@
+ss://a061d5a3-c962-4d05-978d-b3e14d667165@15.204.73.189:443?type=tcp&encryption=none&security=reality&pbk=_dEVhyu4A7XiGfGIjw_OmIHQSGQOC1RkjqFGI1yinRc&fp=chrome&sni=hive.codes&sid=c9&spx=%2F#hive
+vless://a061d5a3-c962-4d05-978d-b3e14d667165@15.204.73.189:443?type=tcp&encryption=none&security=reality&pbk=_dEVhyu4A7XiGfGIjw_OmIHQSGQOC1RkjqFGI1yinRc&fp=chrome&sni=hive.codes&sid=c9&spx=%2F#hive
