@@ -9,7 +9,7 @@ ss://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv44.zedmodeonfu.cyou:443?encryption=
 ss://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv44.zedmodeonfu.cyou:443?encryption=none&type=xhttp&security=tls&path=%2Fed%3D2048&host=agnes.global.ssl.fastly.net&mode=packet-up&sni=grok.com&alpn=h2&fp=chrome&pinSHA256=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E#ConfigX2ray
 ss://54a84681-99f5-4cff-b42a-832746b0877d@cf.0sm.com:443?encryption=none&type=ws&security=tls&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com&alpn=http%2F1.1&fp=chrome#ConfigX2ray
 ss://7f116341-0109-4266-875b-828176e74040@109.176.202.7:443?encryption=none&type=tcp&security=reality&headerType=none&sni=id-nl-01.mintrocket.org&fp=firefox&pbk=XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q&sid=fee1f986a72444db&flow=xtls-rprx-vision#ConfigX2ray
-ss://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.6:8080?encryption=none&type=ws&host=free.nadun.store&path=/&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%B0[www.v2nodes.com]%20vless-LK-6...
+ss://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?encryption=none&type=ws&host=95.174.68.188&path=/vless&mux=false&packetEncoding=none#%F0%9F%87%A6%F0%9F%87%AA[www.v2nodes.com]%20vless-AE-1...
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.188.145.2:443#ConfigX2ray
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.224.217.157:443#ConfigX2ray
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@52.57.122.57:443#ConfigX2ray
@@ -20,10 +20,16 @@ ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNEx
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@8.211.120.204:443#ConfigX2ray
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#ConfigX2ray
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#ConfigX2ray
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080?mux=false#%F0%9F%8F%B3[www.v2nodes.com]%20ss-%20%235
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080#ConfigX2ray
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080?mux=false#%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1564...
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443?mux=false#%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1443...
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999?mux=false#%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1616...
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999?mux=false#%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1619...%20%234
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999?mux=false#%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1616...
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.61.232:19999#ConfigX2ray
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.83:19999#ConfigX2ray
+ss://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?encryption=none&security=tls&sni=138-124-86-230.sslip.io&fp=firefox&type=grpc&serviceName=138-124-86-230-sslip-io&mux=false&packetEncoding=none#%F0%9F%87%B8%F0%9F%87%AA[www.v2nodes.com]%20vless-SE-1...%20%232
 ss://b674832d-7d03-4758-ae33-7af083a1e40e@esg.cryo-networks.com:443?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=edge&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#ConfigX2ray
 ss://b674832d-7d03-4758-ae33-7af083a1e40e@fdn2.code-academy.ir:8080?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=firefox&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#ConfigX2ray
 ss://b674832d-7d03-4758-ae33-7af083a1e40e@fdn6.code-academy.ir:8080?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=firefox&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#ConfigX2ray
@@ -46,7 +52,8 @@ vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv44.zedmodeonfu.cyou:443?encrypti
 vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv44.zedmodeonfu.cyou:443?encryption=none&type=xhttp&security=tls&path=%2Fed%3D2048&host=agnes.global.ssl.fastly.net&mode=packet-up&sni=grok.com&alpn=h2&fp=chrome&pinSHA256=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E#ConfigX2ray
 vless://54a84681-99f5-4cff-b42a-832746b0877d@cf.0sm.com:443?encryption=none&type=ws&security=tls&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com&alpn=http%2F1.1&fp=chrome#ConfigX2ray
 vless://7f116341-0109-4266-875b-828176e74040@109.176.202.7:443?encryption=none&type=tcp&security=reality&headerType=none&sni=id-nl-01.mintrocket.org&fp=firefox&pbk=XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q&sid=fee1f986a72444db&flow=xtls-rprx-vision#ConfigX2ray
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.6:8080?encryption=none&type=ws&host=free.nadun.store&path=/&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%B0[www.v2nodes.com]%20vless-LK-6...
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?encryption=none&type=ws&host=95.174.68.188&path=/vless&mux=false&packetEncoding=none#%F0%9F%87%A6%F0%9F%87%AA[www.v2nodes.com]%20vless-AE-1...
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?encryption=none&security=tls&sni=138-124-86-230.sslip.io&fp=firefox&type=grpc&serviceName=138-124-86-230-sslip-io&mux=false&packetEncoding=none#%F0%9F%87%B8%F0%9F%87%AA[www.v2nodes.com]%20vless-SE-1...%20%232
 vless://b674832d-7d03-4758-ae33-7af083a1e40e@esg.cryo-networks.com:443?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=edge&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#ConfigX2ray
 vless://b674832d-7d03-4758-ae33-7af083a1e40e@fdn2.code-academy.ir:8080?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=firefox&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#ConfigX2ray
 vless://b674832d-7d03-4758-ae33-7af083a1e40e@fdn6.code-academy.ir:8080?encryption=none&type=tcp&security=reality&headerType=none&sni=tgju.org&fp=firefox&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60&flow=xtls-rprx-vision#ConfigX2ray
